@@ -1,0 +1,13 @@
+# Simulation
+mujoco==3.13.0
+numpy>=2.0,<3
+
+# SAC training and evaluation
+gymnasium>=1.0
+stable-baselines3>=2.4
+torch>=2.2
+tensorboard>=2.15
+
+# LeRobot recording
+lerobot==0.4.4
+imageio[ffmpeg]>=2.30
